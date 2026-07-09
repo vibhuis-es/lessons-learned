@@ -65,7 +65,7 @@ emerge.
 ## Install
 
 ```shell
-/plugin marketplace add vibhu-bhutani/lessons-learned   # replace with the repo's owner/name
+/plugin marketplace add vibhuis/lessons-learned
 /plugin install lessons-learned@vibhu-plugins
 ```
 
@@ -86,7 +86,7 @@ trust the folder — no manual `/plugin marketplace add`:
 {
   "extraKnownMarketplaces": {
     "vibhu-plugins": {
-      "source": { "source": "github", "repo": "vibhu-bhutani/lessons-learned" }
+      "source": { "source": "github", "repo": "vibhuis/lessons-learned" }
     }
   },
   "enabledPlugins": {
