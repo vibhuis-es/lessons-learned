@@ -1,0 +1,10 @@
+{
+  "name": "lessons-learned",
+  "description": "A self-maintaining 'lessons learned' skill framework. A router skill auto-routes to domain sub-skills (db / api / frontend / jobs / email) based on the task, so hard-won production bugs are surfaced before you write code that repeats them. Adapt the example entries to your own stack.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Vibhu Bhutani"
+  },
+  "homepage": "https://github.com/YOUR-GITHUB-USERNAME/lessons-learned",
+  "license": "MIT"
+}

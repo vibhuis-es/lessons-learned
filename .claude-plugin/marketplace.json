@@ -1,0 +1,16 @@
+{
+  "name": "vibhu-plugins",
+  "owner": {
+    "name": "Vibhu Bhutani"
+  },
+  "metadata": {
+    "description": "Skills and plugins for Claude Code by Vibhu Bhutani. Includes 'lessons-learned', a self-maintaining framework that surfaces past production bugs before you rewrite them."
+  },
+  "plugins": [
+    {
+      "name": "lessons-learned",
+      "source": "./plugins/lessons-learned",
+      "description": "A self-maintaining 'lessons learned' skill framework: a router skill that auto-loads the right domain sub-skill (db, api, frontend, jobs, email) so past production bugs stop repeating. Ships with real-world example entries you replace with your own."
+    }
+  ]
+}
